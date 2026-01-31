@@ -4,6 +4,7 @@
   "description": "Уведомление о стриме на твиче в ТГ",
   "main": "twitch-notifier.js",
   "scripts": {
+    "push-all": "git push origin main && git push gitverse main",
     "start": "node bot.js",
     "update-token": "node update-token.js"
   },
